@@ -1,0 +1,32 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and runtime output
+*.log
+logs/
+
+# Build artifacts
+build/
+dist/
+out/
+target/
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.*
+
+# Local prototype data
+*.sqlite
+*.db
+*.tmp
