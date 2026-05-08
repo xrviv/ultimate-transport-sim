@@ -4,6 +4,9 @@ Current Status: Early Concept / Prototype Planning
 
 Ultimate Transport Sim is an OpenTTD-inspired transport and economy simulation where people are simulated agents instead of abstract passenger counts. The initial goal is not a full life simulator. It is a focused prototype where homes, jobs, food needs, wages, commuting time, and transport networks interact to create believable city growth and economic pressure.
 
+<img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/e238e840-aa3c-4b6c-b3e9-095c24cf1563" />
+
+
 The project explores how infrastructure shapes economic geography: roads and buses should reduce travel time, expand practical job access, improve productivity, and change where people want to live and work.
 
 ## Design Pillars
