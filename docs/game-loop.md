@@ -1,6 +1,6 @@
 # Game Loop
 
-The core loop is about observing demand, building infrastructure, and watching economic outcomes change.
+The first core loop is about observing demand, building infrastructure, and watching economic outcomes change. Later loops should expand from transport and food access into wider social, infrastructure, governance, and environmental consequences.
 
 ## Prototype Loop
 
@@ -20,6 +20,7 @@ The player should care about where roads go, where buses stop, and how transport
 
 - One time scale.
 - Simple daily routine.
-- No detailed family systems.
-- No individual personality simulation.
+- No detailed family systems in the first prototype.
+- No individual personality simulation in the first prototype.
 - No complex zoning until commuting and productivity are proven.
+- No disaster, governance, or regional logistics systems until the small commute and economy loop is readable.

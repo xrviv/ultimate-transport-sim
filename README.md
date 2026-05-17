@@ -2,39 +2,113 @@
 
 Current Status: Early Concept / Prototype Planning
 
-Ultimate Transport Sim is an OpenTTD-inspired transport and economy simulation where people are simulated agents instead of abstract passenger counts. The initial goal is not a full life simulator. It is a focused prototype where homes, jobs, food needs, wages, commuting time, and transport networks interact to create believable city growth and economic pressure.
+Ultimate Transport Sim is a long-term societal simulation project focused first on Philippine-style urban and regional systems. The initial executable milestone is small, but the vision is much broader than transport alone: a living cityscape where humans, businesses, transport networks, infrastructure, economics, logistics, migration, governance, disasters, utilities, and social behavior interact over time.
 
 <img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/e238e840-aa3c-4b6c-b3e9-095c24cf1563" />
 
 
-The project explores how infrastructure shapes economic geography: roads and buses should reduce travel time, expand practical job access, improve productivity, and change where people want to live and work.
+The project explores how infrastructure shapes economic geography and social outcomes. Roads and buses should reduce travel time, expand practical job access, improve productivity, change where people want to live and work, and eventually interact with wider systems such as housing pressure, fuel shortages, port logistics, flooding, brownouts, strikes, inflation, migration, public policy, and regional interconnectivity.
+
+## Long-Term Vision
+
+The long-term goal is to simulate a living Philippine cityscape, and potentially eventually larger regions of the Philippines. The simulation should be able to represent dense neighborhoods, informal and formal economies, constrained infrastructure, road congestion, public transit demand, inter-island logistics, weather and disaster pressure, public policy, and the social consequences of scarcity.
+
+The game should aim for emergent behavior arising from interconnected systems rather than scripted scenario events. A flood should matter because it damages infrastructure, blocks commutes, disrupts food deliveries, reduces business revenue, strains household budgets, and changes migration pressure. A fuel shortage should matter because transport costs rise, buses run less often, goods arrive late, workers miss shifts, prices increase, and public dissatisfaction grows.
+
+The project name still reflects the initial transport-heavy prototype, but the intended destination is a broader city and society simulation.
+
+## Simulation Layers
+
+The simulation should be designed as layered systems:
+
+Humans -> Businesses -> Infrastructure -> Economy -> Society -> Governance -> Environment
+
+Lower layers provide concrete constraints and events. Higher layers summarize and react to those constraints. For example:
+
+- Humans create trips, labor supply, household spending, hunger, migration pressure, and social stress.
+- Businesses convert labor, utilities, goods, and customer access into wages, prices, output, and demand.
+- Infrastructure determines travel time, service reliability, logistics capacity, power access, flood exposure, and repair needs.
+- The economy aggregates wages, prices, shortages, productivity, unemployment, inflation, and household affordability.
+- Society emerges from welfare, inequality, access, disruption, trust, unrest, strikes, and informal adaptation.
+- Governance changes rules, budgets, public services, taxation, subsidies, emergency response, and enforcement.
+- Environment applies weather, flooding, heat, geography, pollution, resource constraints, and disaster risk.
+
+See `docs/simulation-layers.md` for a fuller design sketch.
+
+## Philippine Context
+
+The initial setting should be inspired by Philippine urban and regional realities rather than a generic grid city. Important context includes:
+
+- Jeepneys, buses, tricycles, walking, private vehicles, terminals, and transfer friction.
+- Mixed-use neighborhoods where homes, sari-sari stores, markets, schools, terminals, and small workplaces sit close together.
+- Metro-style congestion, constrained road space, and uneven public transit coverage.
+- Brownouts, water interruptions, flood-prone streets, typhoons, and infrastructure fragility.
+- Ports, ferries, island geography, regional trade, and inter-city logistics.
+- Informal work, remittances, household pressure, rent stress, and migration from provinces into cities.
+- Governance through barangays, cities, national agencies, public works, transport regulation, and emergency response.
+
+The simulation should treat this context as design input, not decoration. Systems should be built so Philippine-style constraints change behavior and outcomes.
+
+## Emergent Systems
+
+The project should prefer systems that combine into larger consequences:
+
+- Power outages and brownouts affecting businesses, households, traffic control, refrigeration, productivity, and public trust.
+- Flooding affecting roads, homes, health, commutes, logistics, emergency response, and migration.
+- Civil unrest, strikes, and protests emerging from wages, prices, commute burden, shortages, and policy decisions.
+- Fuel shortages affecting bus frequency, logistics costs, food prices, workplace attendance, and inflation.
+- Housing pressure affecting rent, household budgets, informal settlements, commute length, and access to services.
+- Public transit congestion affecting productivity, safety, satisfaction, route choice, and demand for alternative modes.
+- Port logistics affecting food availability, construction materials, prices, employment, and regional resilience.
+- Environmental systems affecting flood risk, heat stress, pollution, disease pressure, agriculture, and utility demand.
+- Governance and policy affecting budgets, fares, subsidies, land use, public works, disaster response, and social stability.
 
 ## Design Pillars
 
 - Macro believable, micro abstracted.
-- Infrastructure and economics first.
-- Humans exist mainly to generate realistic transport demand.
-- Transport networks should visibly affect productivity and land use.
-- Avoid feature creep until the core commuting and economy loop works.
+- Systems and scalability first.
+- Simulation architecture before graphics.
+- Humans are real agents in the model, but their detail should scale with what creates meaningful system behavior.
+- Transport networks should visibly affect productivity, land use, logistics, service access, and social outcomes.
+- Early prototypes should stay small enough to debug, tune, and understand.
+- Long-term features should be added only when they strengthen the interconnected simulation.
 
 ## Prototype Scope
 
+The first prototype remains intentionally small and manageable:
+
 - Simple tile-based map.
-- 100 humans at startup.
-- Each human has a home, workplace, money, and hunger.
+- 100 humans.
+- One workplace.
 - One food store initially.
-- Roads and buses reduce travel time.
-- Transport infrastructure affects economic productivity.
-- Emergent commuting and city growth are the main focus.
-- Life simulation remains intentionally abstract.
+- Roads and buses.
+- Commute simulation.
+- Basic economy loop with work, wages, hunger, spending, and productivity.
+
+This is only the first executable milestone, not the limit of the vision. It should prove that homes, jobs, food access, wages, transport friction, and business output can create readable emergent behavior on a small tile map.
+
+## Architectural Philosophy
+
+The project intends to build a custom simulation core. Existing engines, renderers, or UI libraries may be useful around the edges, but the heart of the project is the simulation model: agents, ticks, data storage, pathing, schedules, event queues, economic summaries, infrastructure state, and system interactions.
+
+Architecture matters more than graphics initially. Graphics can remain primitive for a long time if the simulation is explainable, scalable, and inspectable. The project should invest early in:
+
+- Clear separation between simulation, rendering, UI, and tooling.
+- Data-oriented structures for large populations, trips, buildings, routes, businesses, and infrastructure.
+- Deterministic or reproducible simulation ticks where practical.
+- Aggregation and level-of-detail for systems that do not need individual updates every tick.
+- Metrics, overlays, logs, and debugging tools that explain why outcomes happened.
+- Custom systems that can grow from 100 humans to thousands and eventually much larger populations.
 
 ## Inspirations
 
 - OpenTTD
 - SimCity 4
 - Cities: Skylines
+- Dwarf Fortress
 - Workers & Resources: Soviet Republic
 - Factorio
+- RimWorld
 
 ## Repository Layout
 

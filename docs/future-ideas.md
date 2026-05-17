@@ -14,7 +14,18 @@ These ideas are intentionally parked until the basic transport and economy proto
 - Public budgets, fares, and operating costs.
 - Procedural town growth.
 - Scenario objectives.
+- Power outages and brownouts.
+- Flooding and typhoon disruption.
+- Fuel shortages.
+- Inflation and price pressure.
+- Housing pressure and informal settlement growth.
+- Migration between districts, cities, and islands.
+- Public transit crowding, queues, and unreliable headways.
+- Civil unrest, strikes, and protest pressure.
+- Port logistics and inter-island freight.
+- Environmental systems such as heat, pollution, water, and flood risk.
+- Governance, policy, budgets, public works, and emergency response.
 
 ## Feature Creep Guardrails
 
-Do not add systems just because they are common in city builders. Each new feature should strengthen the core claim: transport infrastructure changes economic geography through human movement.
+Do not add systems just because they are common in city builders. Each new feature should strengthen the core claim: interconnected infrastructure, human behavior, economics, governance, and environment create emergent societal outcomes.

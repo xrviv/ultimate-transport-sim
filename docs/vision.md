@@ -1,16 +1,18 @@
 # Vision
 
-Ultimate Transport Sim is a transport and economy simulation inspired by OpenTTD, but with humans represented as simple simulated agents. Passengers are not just cargo categories. They are people with homes, workplaces, money, hunger, and travel constraints.
+Ultimate Transport Sim is a long-term societal simulation project that begins with transport and economy because those systems create strong, readable constraints. The long-term goal is a living Philippine cityscape, and eventually possibly larger connected regions, where humans, businesses, infrastructure, economics, logistics, migration, governance, disasters, utilities, and social behavior interact over time.
 
-The prototype should make transport infrastructure feel economically meaningful. A better road or bus network should reduce commute time, make more jobs reachable, improve workplace output, and influence how the settlement grows.
+The first prototype should make transport infrastructure feel economically meaningful. A better road or bus network should reduce commute time, make jobs and food more reachable, improve workplace output, and influence how the settlement grows. Later prototypes should connect those same foundations to brownouts, flooding, fuel shortages, housing pressure, strikes, public transit congestion, inflation, port logistics, migration, and public policy.
 
 ## Guiding Philosophy
 
 - Macro believable, micro abstracted.
-- Avoid overcomplicated life simulation.
-- Build infrastructure and economic feedback first.
-- Use humans to generate transport demand, not to simulate every detail of life.
-- Let transport shape economic geography.
+- Build a custom simulation core before investing heavily in presentation.
+- Treat graphics as a support layer; primitive visuals are acceptable while systems mature.
+- Let transport shape economic geography, logistics, access, and social outcomes.
+- Use layered simulation: humans, businesses, infrastructure, economy, society, governance, and environment.
+- Prefer emergent behavior from connected systems over scripted events.
+- Keep early prototypes small enough to debug, but avoid architecture that blocks long-term scale.
 
 ## Initial Success Criteria
 
@@ -19,3 +21,11 @@ The prototype should make transport infrastructure feel economically meaningful.
 - Roads and buses change travel time in a visible way.
 - City growth emerges from access to jobs and services.
 - The simulation remains readable enough to debug and tune.
+
+## Long-Term Success Criteria
+
+- Local disruptions propagate through multiple systems in believable ways.
+- Households, businesses, and public systems react differently to scarcity, access, and risk.
+- Regional movement of people and goods can affect city prices, employment, shortages, and stability.
+- Policy decisions create tradeoffs instead of simple bonuses.
+- The player can inspect why outcomes emerged from the underlying systems.

@@ -1,0 +1,57 @@
+# Agent Guidance
+
+This repository is for a long-term societal simulation that begins with transport and economy systems in a Philippine-inspired cityscape. The first playable milestone is intentionally small, but the architecture should leave room for humans, businesses, infrastructure, economics, logistics, migration, governance, disasters, social behavior, utilities, power systems, and regional interconnectivity.
+
+## Long-Term Simulation Goals
+
+- Simulate a living Philippine cityscape, and eventually possibly larger connected regions.
+- Let behavior emerge from interactions between agents, businesses, infrastructure, economy, society, governance, and environment.
+- Make transport, utilities, logistics, disasters, prices, migration, and policy decisions interact through measurable systems.
+- Keep outcomes inspectable so designers and players can understand why they happened.
+
+## Architectural Principles
+
+- Build a custom simulation core; treat graphics and presentation as secondary until the simulation is solid.
+- Keep simulation logic separate from rendering, UI, persistence, and tooling.
+- Prefer data-oriented structures for populations, trips, routes, buildings, businesses, infrastructure, and events.
+- Use simulation ticks, event queues, cached summaries, and level-of-detail where they improve scale.
+- Make systems deterministic or reproducible where practical.
+- Add metrics and debug views early, especially for commute time, missed work, hunger, wages, productivity, shortages, service access, and social stress.
+
+## Early Prototype Discipline
+
+The first executable milestone should stay small:
+
+- Tile map.
+- 100 humans.
+- One workplace.
+- One food store.
+- Roads and buses.
+- Commute simulation.
+- Basic economy loop.
+
+Do not expand the prototype just because a later system is interesting. Add only the behavior needed to prove the first loop: humans travel, work, earn, eat, spend, and respond to transport friction.
+
+## Anti-Feature-Creep Philosophy
+
+Large-scale ambition does not mean every system belongs in the first build. Park future systems in documentation until the simulation has a working foundation. New features should earn their place by strengthening emergence, scalability, or debuggability.
+
+When a future feature is proposed, ask:
+
+- What lower-level system produces it?
+- What higher-level behavior does it affect?
+- What metrics would prove it works?
+- Can it be represented with aggregation before individual detail?
+- Does it make the first prototype harder to understand?
+
+## Emergent Systems
+
+Prefer interactions over scripts. A brownout, flood, strike, fuel shortage, or inflation spike should matter because it changes infrastructure reliability, business output, household welfare, transport access, prices, and public trust.
+
+Avoid isolated modifiers that do not connect to the rest of the model.
+
+## Scalability And Data-Oriented Thinking
+
+Assume the project may need to scale from 100 humans to thousands and eventually much larger populations. Avoid architecture that requires every agent to perform expensive decisions every frame. Use batching, summaries, route caching, spatial indexing, event queues, and district-level aggregation where appropriate.
+
+Primitive graphics are acceptable for a long time. A readable, scalable, explainable simulation is the priority.

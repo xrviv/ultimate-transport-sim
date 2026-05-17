@@ -1,6 +1,6 @@
 # Humans
 
-Humans are simple agents that create believable transport demand. They are not intended to become full life simulation characters in the early prototype.
+Humans are the base agents of the simulation. In the first prototype they create transport demand, labor supply, food demand, wages, spending, hunger, and commute pressure. Over time they may also create household formation, migration pressure, service demand, political dissatisfaction, informal adaptation, and social behavior.
 
 ## Initial Human Model
 
@@ -22,7 +22,7 @@ Humans should attempt to:
 
 ## Abstraction Rules
 
-Humans should be detailed enough to create demand and economic pressure, but abstract enough that the player is still managing transport and infrastructure. Individual drama, deep preferences, health systems, and social relationships are out of scope for the first prototype.
+Humans should be detailed enough to create demand and economic pressure, but abstract enough for the current simulation scale. The first prototype should avoid expensive per-agent complexity that does not affect commuting, food access, wages, productivity, or system feedback. Later prototypes can add more human detail when it produces meaningful effects at city scale.
 
 ## Useful Metrics
 
@@ -32,3 +32,7 @@ Humans should be detailed enough to create demand and economic pressure, but abs
 - Money distribution.
 - Trips per day by purpose.
 - Unserved transport demand.
+- Household affordability.
+- Service access.
+- Migration pressure.
+- Social stress.
