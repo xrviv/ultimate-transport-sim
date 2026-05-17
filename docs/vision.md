@@ -1,13 +1,14 @@
 # Vision
 
-Ultimate Transport Sim is a long-term societal simulation project that begins with transport and economy because those systems create strong, readable constraints. The long-term goal is a living Philippine cityscape, and eventually possibly larger connected regions, where humans, businesses, infrastructure, economics, logistics, migration, governance, disasters, utilities, and social behavior interact over time.
+NCR is a long-term societal simulation project that begins with transport and economy because those systems create strong, readable constraints. The long-term goal is a living Philippine cityscape, and eventually possibly larger connected regions, where humans, businesses, infrastructure, economics, logistics, migration, governance, disasters, utilities, and social behavior interact over time.
 
 The first prototype should make transport infrastructure feel economically meaningful. A better road or bus network should reduce commute time, make jobs and food more reachable, improve workplace output, and influence how the settlement grows. Later prototypes should connect those same foundations to brownouts, flooding, fuel shortages, housing pressure, strikes, public transit congestion, inflation, port logistics, migration, and public policy.
 
 ## Guiding Philosophy
 
 - Macro believable, micro abstracted.
-- Build a custom simulation core before investing heavily in presentation.
+- Build a custom Rust simulation core before investing heavily in presentation.
+- Use Unreal as the long-term frontend for high-detail isometric or high-angle 3D visualization.
 - Treat graphics as a support layer; primitive visuals are acceptable while systems mature.
 - Let transport shape economic geography, logistics, access, and social outcomes.
 - Use layered simulation: humans, businesses, infrastructure, economy, society, governance, and environment.

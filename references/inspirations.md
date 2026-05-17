@@ -1,10 +1,10 @@
 # Inspirations
 
-Ultimate Transport Sim draws from several simulation and logistics games while trying to keep a narrow prototype scope.
+NCR draws from several simulation and logistics games while trying to keep a narrow prototype scope.
 
 ## OpenTTD
 
-OpenTTD is the main structural inspiration: transport networks, route planning, infrastructure investment, and economic feedback. Ultimate Transport Sim differs by making passenger demand emerge from simulated humans with homes, jobs, money, and hunger.
+OpenTTD is the main structural inspiration: transport networks, route planning, infrastructure investment, and economic feedback. NCR differs by making passenger demand emerge from simulated humans with homes, jobs, money, and hunger.
 
 ## SimCity 4
 
@@ -16,7 +16,7 @@ Cities: Skylines is a reference for readable traffic and transit problems, espec
 
 ## Dwarf Fortress
 
-Dwarf Fortress is a reference for deep emergence from many simple interacting systems. Ultimate Transport Sim should not copy its fantasy setting or interface, but it should learn from the way environment, work, material constraints, and agent needs can combine into unexpected stories.
+Dwarf Fortress is a reference for deep emergence from many simple interacting systems. NCR should not copy its fantasy setting or interface, but it should learn from the way environment, work, material constraints, and agent needs can combine into unexpected stories.
 
 ## Workers & Resources: Soviet Republic
 
@@ -28,4 +28,4 @@ Factorio is a reference for clarity, feedback, and infrastructure-driven problem
 
 ## RimWorld
 
-RimWorld is a reference for readable agents, escalating pressures, and system-driven events. Ultimate Transport Sim should adapt that lesson at city scale: people should remain understandable while larger social and economic behavior emerges from conditions around them.
+RimWorld is a reference for readable agents, escalating pressures, and system-driven events. NCR should adapt that lesson at city scale: people should remain understandable while larger social and economic behavior emerges from conditions around them.

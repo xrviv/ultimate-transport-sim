@@ -1,6 +1,6 @@
 # Simulation Layers
 
-Ultimate Transport Sim should be built as a layered simulation. Lower layers create concrete events and constraints. Higher layers aggregate, interpret, and react to those conditions.
+NCR should be built as a layered simulation. Lower layers create concrete events and constraints. Higher layers aggregate, interpret, and react to those conditions.
 
 The intended conceptual stack is:
 

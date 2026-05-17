@@ -1,8 +1,8 @@
-# Ultimate Transport Sim
+# NCR
 
 Current Status: Early Concept / Prototype Planning
 
-Ultimate Transport Sim is a long-term societal simulation project focused first on Philippine-style urban and regional systems. The initial executable milestone is small, but the vision is much broader than transport alone: a living cityscape where humans, businesses, transport networks, infrastructure, economics, logistics, migration, governance, disasters, utilities, and social behavior interact over time.
+NCR is a long-term societal simulation project focused first on Philippine-style urban and regional systems. The initial executable milestone is small, but the vision is much broader than transport alone: a living cityscape where humans, businesses, transport networks, infrastructure, economics, logistics, migration, governance, disasters, utilities, and social behavior interact over time.
 
 <img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/e238e840-aa3c-4b6c-b3e9-095c24cf1563" />
 
@@ -17,7 +17,7 @@ The long-term goal is to simulate a living Philippine cityscape, and potentially
 
 The game should aim for emergent behavior arising from interconnected systems rather than scripted scenario events. A flood should matter because it damages infrastructure, blocks commutes, disrupts food deliveries, reduces business revenue, strains household budgets, and changes migration pressure. A fuel shortage should matter because transport costs rise, buses run less often, goods arrive late, workers miss shifts, prices increase, and public dissatisfaction grows.
 
-The project name still reflects the initial transport-heavy prototype, but the intended destination is a broader city and society simulation.
+The intended destination is a broader city and society simulation.
 
 ## Simulation Layers
 
@@ -99,11 +99,12 @@ Vehicle-specific fuel consumption, gasoline imports, tanker arrivals, fuel depot
 
 ## Architectural Philosophy
 
-The project intends to build a custom simulation core. Existing engines, renderers, or UI libraries may be useful around the edges, but the heart of the project is the simulation model: agents, ticks, data storage, pathing, schedules, event queues, economic summaries, infrastructure state, and system interactions.
+The project intends to build a custom Rust simulation core with an Unreal Engine frontend. Unreal should provide rendering, camera, UI, input, lighting, asset pipelines, animation, and visualization. Rust should remain the simulation authority for agents, ticks, data storage, pathing, schedules, event queues, economic summaries, infrastructure state, and system interactions.
 
-Architecture matters more than graphics initially. Graphics can remain primitive for a long time if the simulation is explainable, scalable, and inspectable. The project should invest early in:
+Architecture matters more than graphics initially. Even though the long-term visual target is high-detail isometric 3D, graphics can remain primitive for a long time if the simulation is explainable, scalable, and inspectable. The project should invest early in:
 
 - Clear separation between simulation, rendering, UI, and tooling.
+- A narrow bridge between Rust and Unreal so Unreal renders snapshots and sends player commands without owning simulation truth.
 - Data-oriented structures for large populations, trips, buildings, routes, businesses, and infrastructure.
 - Individual financial ledgers for economic entities where the detail affects gameplay: shops, employers, farms, logistics firms, utilities, and later landlords or ports.
 - Deterministic or reproducible simulation ticks where practical.
@@ -112,6 +113,14 @@ Architecture matters more than graphics initially. Graphics can remain primitive
 - Custom systems that can grow from 100 humans to thousands and eventually much larger populations.
 
 Future hardware, quantum computing, or new programming languages may open opportunities later, but the project should not depend on future technology to rescue inefficient design. The simulation should use the right resolution and time scale for each system: vehicles, trips, shops, households, farms, land markets, migration, and governance do not all need to update at the same frequency.
+
+## Visual Direction
+
+The long-term visual target is a high-detail isometric or high-angle 3D management view: dense city blocks, roads, rail, ports, terminals, markets, farms, fuel depots, visible people and vehicles, agent status bubbles, bottom toolbars, minimaps, and rich inspection panels.
+
+HumanitZ is useful as a reference for high-angle 3D mood and grounded asset detail, but NCR should stay a systems management game. A better target is an isometric city/transport simulation with modern 3D detail, strong overlays, and readable UI.
+
+See `docs/visual-direction.md` for more detail.
 
 ## Inspirations
 
@@ -127,5 +136,7 @@ Future hardware, quantum computing, or new programming languages may open opport
 
 - `docs/` contains design notes for the core simulation systems.
 - `prototypes/` contains experiments and throwaway playable tests.
+- `crates/` will contain Rust simulation and bridge crates once implementation begins.
+- `unreal/` will contain the Unreal project once implementation begins.
 - `screenshots/` stores images from prototypes and development builds.
 - `references/` captures influences, comparisons, and research notes.

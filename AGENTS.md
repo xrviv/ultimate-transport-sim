@@ -14,8 +14,9 @@ This repository is for a long-term societal simulation that begins with transpor
 
 ## Architectural Principles
 
-- Build a custom simulation core; treat graphics and presentation as secondary until the simulation is solid.
+- Build a custom Rust simulation core with an Unreal Engine frontend; treat graphics and presentation as secondary until the simulation is solid.
 - Keep simulation logic separate from rendering, UI, persistence, and tooling.
+- Keep Unreal as the renderer, UI shell, camera/input layer, asset pipeline, and visualization layer. Do not make Unreal Actors, Blueprints, or level objects the source of simulation truth.
 - Prefer data-oriented structures for populations, trips, routes, buildings, businesses, infrastructure, and events.
 - Use simulation ticks, event queues, cached summaries, and level-of-detail where they improve scale.
 - Make systems deterministic or reproducible where practical.
@@ -64,3 +65,5 @@ Assume the project may need to scale from 100 humans to thousands and eventually
 Do not interpret future ambition as a requirement to simulate every entity at maximum detail every rendered frame. Use the right resolution and time scale for each system, and keep modules replaceable so future hardware, accelerators, or languages can improve specific subsystems without rewriting the whole project.
 
 Primitive graphics are acceptable for a long time. A readable, scalable, explainable simulation is the priority.
+
+Long-term visuals may target a high-detail isometric or high-angle 3D city-management presentation. Use `docs/visual-direction.md` as the visual reference direction, but do not let visual ambition derail the first fixed-building commute and economy loop.
