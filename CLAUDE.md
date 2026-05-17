@@ -6,6 +6,10 @@ The user wants performance, offline play, long-term expandability, and a simulat
 
 Individual shops, businesses, and farms should eventually be trackable economic entities with their own financials. Model revenue, expenses, wages, inventory, cash reserves, profit or loss, and viability pressure when those details affect simulation behavior.
 
+The player should eventually be able to buy land, build shops, businesses, and farms, and manage those enterprises. Player-owned operations should use the same simulation rules as non-player entities.
+
+Vehicles should eventually include public transport, private cars, tricycles, motorcycles, freight trucks, and service fleets. Motorized vehicles should depend on fuel. Gasoline and diesel should eventually enter the simulation through imported tanker deliveries, ports, fuel terminals, depots, distributors, and fuel stations.
+
 ## Core Direction
 
 Use this architecture:
@@ -57,6 +61,10 @@ Keep the first prototype intentionally small:
 - Basic money, hunger, wage, spending, and productivity loop.
 - Simple trackable financials for the first workplace and food store.
 - Simple metrics panel or debug output.
+
+Do not add player land buying or business construction to this first milestone. Use fixed buildings first so the simulation loop can be validated.
+
+Do not add detailed vehicle fuel consumption or imported fuel logistics to this first milestone. Treat buses as simple travel-time reducers until the basic commute and economy loop works.
 
 This is only the first executable milestone, not the limit of the project vision.
 
@@ -130,9 +138,17 @@ Early code should make this path possible:
 
 Do not over-engineer the first prototype, but do not build it in a way that blocks scale.
 
+Future-proofing does not mean simulating every human, business, peso, item, vehicle, crop, and land parcel at maximum detail every frame. Use the right resolution and natural update rhythm for each system: trips, shops, households, farms, land values, migration, and governance should not all update at the same frequency.
+
+Treat future hardware, quantum computing, and new programming languages as possible opportunities, not assumptions. Keep the architecture modular with clear APIs, reproducible ticks, benchmarks, tests, and replaceable subsystems so better technology can accelerate parts of the simulation later.
+
 ## Feature Discipline
 
 Do not add disasters, governance, migration, brownouts, inflation, civil unrest, housing markets, port logistics, or regional interconnectivity in the first playable milestone.
+
+Do not add player land purchasing, business construction, or deep enterprise management in the first playable milestone.
+
+Do not add fuel imports, tanker schedules, depots, fuel stations, or per-vehicle gasoline consumption in the first playable milestone.
 
 Document those systems, but implement only the small loop first:
 

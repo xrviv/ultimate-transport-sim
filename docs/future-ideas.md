@@ -23,8 +23,11 @@ These ideas are intentionally parked until the basic transport and economy proto
 - Public transit crowding, queues, and unreliable headways.
 - Civil unrest, strikes, and protest pressure.
 - Port logistics and inter-island freight.
+- Imported fuel chain: tankers abroad, ports, depots, fuel stations, and vehicle consumption.
+- Vehicle classes including public transport, private cars, tricycles, motorcycles, freight trucks, and service fleets.
 - Environmental systems such as heat, pollution, water, and flood risk.
 - Governance, policy, budgets, public works, and emergency response.
+- Player land purchasing, business construction, farm operation, and enterprise management.
 
 ## Feature Creep Guardrails
 

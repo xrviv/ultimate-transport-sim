@@ -7,7 +7,9 @@ Ultimate Transport Sim is a long-term societal simulation project focused first 
 <img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/e238e840-aa3c-4b6c-b3e9-095c24cf1563" />
 
 
-The project explores how infrastructure shapes economic geography and social outcomes. Roads and buses should reduce travel time, expand practical job access, improve productivity, change where people want to live and work, and eventually interact with wider systems such as housing pressure, fuel shortages, port logistics, flooding, brownouts, strikes, inflation, migration, public policy, and regional interconnectivity.
+The project explores how infrastructure shapes economic geography and social outcomes. Roads, buses, jeepney-like routes, tricycles, private cars, trucks, and other vehicles should reduce or constrain access depending on capacity, congestion, fuel availability, and cost. Transport should eventually interact with wider systems such as housing pressure, fuel shortages, port logistics, flooding, brownouts, strikes, inflation, migration, public policy, and regional interconnectivity.
+
+The player should eventually be able to buy land, build shops, businesses, farms, and infrastructure on owned or permitted land, and manage those operations through prices, wages, inventory, staffing, logistics, utilities, and expansion decisions.
 
 ## Long-Term Vision
 
@@ -44,6 +46,7 @@ The initial setting should be inspired by Philippine urban and regional realitie
 - Metro-style congestion, constrained road space, and uneven public transit coverage.
 - Brownouts, water interruptions, flood-prone streets, typhoons, and infrastructure fragility.
 - Ports, ferries, island geography, regional trade, and inter-city logistics.
+- Imported fuel arriving through tankers, ports, depots, and local distribution networks.
 - Informal work, remittances, household pressure, rent stress, and migration from provinces into cities.
 - Governance through barangays, cities, national agencies, public works, transport regulation, and emergency response.
 
@@ -57,12 +60,14 @@ The project should prefer systems that combine into larger consequences:
 - Flooding affecting roads, homes, health, commutes, logistics, emergency response, and migration.
 - Civil unrest, strikes, and protests emerging from wages, prices, commute burden, shortages, and policy decisions.
 - Fuel shortages affecting bus frequency, logistics costs, food prices, workplace attendance, and inflation.
+- Gasoline and diesel supply chains where imported tanker deliveries, port delays, depot capacity, and distribution disruptions affect public transport, private cars, tricycles, freight, farm inputs, and prices.
 - Housing pressure affecting rent, household budgets, informal settlements, commute length, and access to services.
 - Public transit congestion affecting productivity, safety, satisfaction, route choice, and demand for alternative modes.
 - Port logistics affecting food availability, construction materials, prices, employment, and regional resilience.
 - Environmental systems affecting flood risk, heat stress, pollution, disease pressure, agriculture, and utility demand.
 - Governance and policy affecting budgets, fares, subsidies, land use, public works, disaster response, and social stability.
 - Individual shops, businesses, and farms with their own revenue, expenses, inventory, wages, cash reserves, profit or loss, and closure or expansion pressure.
+- Player-owned land and enterprises competing within the same simulation rules as other economic entities.
 
 ## Design Pillars
 
@@ -88,6 +93,10 @@ The first prototype remains intentionally small and manageable:
 
 This is only the first executable milestone, not the limit of the vision. It should prove that homes, jobs, food access, wages, transport friction, and business output can create readable emergent behavior on a small tile map.
 
+Player land purchasing, business construction, farm operation, and deep management are later systems. The first prototype can use fixed buildings so the economy and commute loop are easy to validate.
+
+Vehicle-specific fuel consumption, gasoline imports, tanker arrivals, fuel depots, and fuel retail are also later systems. The first prototype can treat buses as simple travel-time reducers until the commute loop works.
+
 ## Architectural Philosophy
 
 The project intends to build a custom simulation core. Existing engines, renderers, or UI libraries may be useful around the edges, but the heart of the project is the simulation model: agents, ticks, data storage, pathing, schedules, event queues, economic summaries, infrastructure state, and system interactions.
@@ -101,6 +110,8 @@ Architecture matters more than graphics initially. Graphics can remain primitive
 - Aggregation and level-of-detail for systems that do not need individual updates every tick.
 - Metrics, overlays, logs, and debugging tools that explain why outcomes happened.
 - Custom systems that can grow from 100 humans to thousands and eventually much larger populations.
+
+Future hardware, quantum computing, or new programming languages may open opportunities later, but the project should not depend on future technology to rescue inefficient design. The simulation should use the right resolution and time scale for each system: vehicles, trips, shops, households, farms, land markets, migration, and governance do not all need to update at the same frequency.
 
 ## Inspirations
 

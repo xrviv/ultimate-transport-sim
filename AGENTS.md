@@ -8,6 +8,8 @@ This repository is for a long-term societal simulation that begins with transpor
 - Let behavior emerge from interactions between agents, businesses, infrastructure, economy, society, governance, and environment.
 - Make transport, utilities, logistics, disasters, prices, migration, and policy decisions interact through measurable systems.
 - Treat individual shops, businesses, and farms as trackable economic entities where revenue, costs, inventory, wages, cash, profit or loss, and viability affect the simulation.
+- Treat vehicles and fuel as connected systems over the long term: public transport, private cars, tricycles, freight, and service fleets should eventually depend on imported fuel, ports, depots, stations, and distribution.
+- Support a long-term path where the player can buy land, build businesses or farms, and manage those enterprises under the same simulation rules as other entities.
 - Keep outcomes inspectable so designers and players can understand why they happened.
 
 ## Architectural Principles
@@ -33,6 +35,10 @@ The first executable milestone should stay small:
 
 Do not expand the prototype just because a later system is interesting. Add only the behavior needed to prove the first loop: humans travel, work, earn, eat, spend, and respond to transport friction.
 
+Player land ownership and business management are long-term goals. Do not implement them before the fixed-building commute and economy loop works.
+
+Detailed vehicle classes, fuel consumption, fuel imports, tanker logistics, depots, and fuel stations are also long-term goals. Do not implement them before the fixed-building commute and economy loop works.
+
 ## Anti-Feature-Creep Philosophy
 
 Large-scale ambition does not mean every system belongs in the first build. Park future systems in documentation until the simulation has a working foundation. New features should earn their place by strengthening emergence, scalability, or debuggability.
@@ -54,5 +60,7 @@ Avoid isolated modifiers that do not connect to the rest of the model.
 ## Scalability And Data-Oriented Thinking
 
 Assume the project may need to scale from 100 humans to thousands and eventually much larger populations. Avoid architecture that requires every agent to perform expensive decisions every frame. Use batching, summaries, route caching, spatial indexing, event queues, and district-level aggregation where appropriate.
+
+Do not interpret future ambition as a requirement to simulate every entity at maximum detail every rendered frame. Use the right resolution and time scale for each system, and keep modules replaceable so future hardware, accelerators, or languages can improve specific subsystems without rewriting the whole project.
 
 Primitive graphics are acceptable for a long time. A readable, scalable, explainable simulation is the priority.

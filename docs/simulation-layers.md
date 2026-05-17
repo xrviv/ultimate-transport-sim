@@ -18,13 +18,15 @@ Businesses transform labor, customers, goods, utilities, land, and transport acc
 
 Individual shops, businesses, and farms should have trackable financials when they matter to the simulation: revenue, expenses, wages, inventory, cash reserves, profit or loss, and viability pressure. Aggregated economic indicators should summarize these entities rather than replacing them completely.
 
+Some businesses and land parcels may be player-owned. Player ownership should add commands and management choices, but it should not exempt those entities from normal simulation constraints such as labor access, logistics, utilities, disasters, policy, customer demand, and competition.
+
 ## Infrastructure
 
-Infrastructure provides access and capacity. It includes roads, transit, utilities, logistics, drainage, ports, and public facilities. Infrastructure can be congested, damaged, unreliable, underfunded, or improved.
+Infrastructure provides access and capacity. It includes roads, transit, utilities, logistics, drainage, ports, fuel terminals, depots, and public facilities. Infrastructure can be congested, damaged, unreliable, underfunded, or improved.
 
 ## Economy
 
-The economy aggregates production, wages, spending, prices, shortages, unemployment, affordability, business financial health, and productivity. It should emerge from the activity of humans and businesses, then feed back into human decisions and business viability.
+The economy aggregates production, wages, spending, prices, shortages, unemployment, affordability, fuel costs, business financial health, and productivity. It should emerge from the activity of humans and businesses, then feed back into human decisions and business viability.
 
 ## Society
 
