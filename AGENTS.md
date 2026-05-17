@@ -7,6 +7,7 @@ This repository is for a long-term societal simulation that begins with transpor
 - Simulate a living Philippine cityscape, and eventually possibly larger connected regions.
 - Let behavior emerge from interactions between agents, businesses, infrastructure, economy, society, governance, and environment.
 - Make transport, utilities, logistics, disasters, prices, migration, and policy decisions interact through measurable systems.
+- Treat individual shops, businesses, and farms as trackable economic entities where revenue, costs, inventory, wages, cash, profit or loss, and viability affect the simulation.
 - Keep outcomes inspectable so designers and players can understand why they happened.
 
 ## Architectural Principles
@@ -16,7 +17,7 @@ This repository is for a long-term societal simulation that begins with transpor
 - Prefer data-oriented structures for populations, trips, routes, buildings, businesses, infrastructure, and events.
 - Use simulation ticks, event queues, cached summaries, and level-of-detail where they improve scale.
 - Make systems deterministic or reproducible where practical.
-- Add metrics and debug views early, especially for commute time, missed work, hunger, wages, productivity, shortages, service access, and social stress.
+- Add metrics and debug views early, especially for commute time, missed work, hunger, wages, productivity, shortages, business financials, service access, and social stress.
 
 ## Early Prototype Discipline
 

@@ -14,7 +14,9 @@ Humans are the smallest social unit in the model. In the first prototype they ne
 
 ## Businesses
 
-Businesses transform labor, customers, goods, utilities, and transport access into output, wages, prices, and demand. Early businesses can be only one workplace and one food store. Later businesses may include markets, ports, factories, informal work, landlords, and service providers.
+Businesses transform labor, customers, goods, utilities, land, and transport access into output, wages, prices, and demand. Early businesses can be only one workplace and one food store. Later businesses may include shops, farms, markets, ports, factories, informal work, landlords, logistics operators, utilities, and service providers.
+
+Individual shops, businesses, and farms should have trackable financials when they matter to the simulation: revenue, expenses, wages, inventory, cash reserves, profit or loss, and viability pressure. Aggregated economic indicators should summarize these entities rather than replacing them completely.
 
 ## Infrastructure
 
@@ -22,7 +24,7 @@ Infrastructure provides access and capacity. It includes roads, transit, utiliti
 
 ## Economy
 
-The economy aggregates production, wages, spending, prices, shortages, unemployment, affordability, and productivity. It should emerge from the activity of humans and businesses, then feed back into human decisions and business viability.
+The economy aggregates production, wages, spending, prices, shortages, unemployment, affordability, business financial health, and productivity. It should emerge from the activity of humans and businesses, then feed back into human decisions and business viability.
 
 ## Society
 

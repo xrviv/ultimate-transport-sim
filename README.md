@@ -26,7 +26,7 @@ Humans -> Businesses -> Infrastructure -> Economy -> Society -> Governance -> En
 Lower layers provide concrete constraints and events. Higher layers summarize and react to those constraints. For example:
 
 - Humans create trips, labor supply, household spending, hunger, migration pressure, and social stress.
-- Businesses convert labor, utilities, goods, and customer access into wages, prices, output, and demand.
+- Businesses, shops, and farms convert labor, utilities, goods, land, and customer access into wages, prices, output, demand, and trackable financial results.
 - Infrastructure determines travel time, service reliability, logistics capacity, power access, flood exposure, and repair needs.
 - The economy aggregates wages, prices, shortages, productivity, unemployment, inflation, and household affordability.
 - Society emerges from welfare, inequality, access, disruption, trust, unrest, strikes, and informal adaptation.
@@ -62,6 +62,7 @@ The project should prefer systems that combine into larger consequences:
 - Port logistics affecting food availability, construction materials, prices, employment, and regional resilience.
 - Environmental systems affecting flood risk, heat stress, pollution, disease pressure, agriculture, and utility demand.
 - Governance and policy affecting budgets, fares, subsidies, land use, public works, disaster response, and social stability.
+- Individual shops, businesses, and farms with their own revenue, expenses, inventory, wages, cash reserves, profit or loss, and closure or expansion pressure.
 
 ## Design Pillars
 
@@ -95,6 +96,7 @@ Architecture matters more than graphics initially. Graphics can remain primitive
 
 - Clear separation between simulation, rendering, UI, and tooling.
 - Data-oriented structures for large populations, trips, buildings, routes, businesses, and infrastructure.
+- Individual financial ledgers for economic entities where the detail affects gameplay: shops, employers, farms, logistics firms, utilities, and later landlords or ports.
 - Deterministic or reproducible simulation ticks where practical.
 - Aggregation and level-of-detail for systems that do not need individual updates every tick.
 - Metrics, overlays, logs, and debugging tools that explain why outcomes happened.
